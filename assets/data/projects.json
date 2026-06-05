@@ -1,0 +1,449 @@
+{
+  "meta": {
+    "portfolioTitle": "4P3X Verse\u2122 Portfolio",
+    "brandLine": "Powered by 4P3X Intelligent AI\u2122 \u2014 Created by Kyzel Kreates\u2122",
+    "tagline": "Demo Mode shows the product. Live Mode runs the product.",
+    "founder": "Ciaran Matthew Kelly",
+    "studio": "Kyzel Kreates\u2122"
+  },
+  "projects": [
+    {
+      "id": "base-os",
+      "title": "4P3X Refractable Base OS\u2122",
+      "url": "https://basev0.vercel.app/",
+      "category": "Base Architecture",
+      "type": "Reusable Modular Dashboard + PWA Base",
+      "status": "Live running project",
+      "baseSystem": "Core reusable base",
+      "tagline": "The reusable software foundation behind the 4P3X Verse\u2122.",
+      "short": "A modular dashboard + PWA base designed to be refactored into multiple sector-ready software systems.",
+      "writeup": "4P3X Refractable Base OS\u2122 is the foundation layer of the 4P3X Verse\u2122. It demonstrates the central idea behind the ecosystem: one carefully structured architecture can be adapted into multiple product directions without rebuilding from scratch. The system is designed around dashboard logic, PWA delivery, local-first demo data, backend-ready live mode planning, reusable UI patterns, and structured project identity. Its purpose is not just to be a demo; it is proof of a repeatable build method. The base shows how a software product can begin as a local-first demonstration, then move toward a live implementation by switching off demo data, connecting a backend, and enabling real users, persistence, authentication, and synchronised workflows.",
+      "features": [
+        "Reusable dashboard shell",
+        "PWA-ready structure",
+        "Demo/live architecture",
+        "Backend-ready planning",
+        "Refactor-friendly content model",
+        "Premium 4P3X styling"
+      ],
+      "targetUsers": [
+        "Founders",
+        "Agencies",
+        "Local organisations",
+        "Grant pilots",
+        "Product builders",
+        "Clients needing custom dashboard + PWA systems"
+      ],
+      "backendReadiness": "Designed to move from local-first demo mode into live mode with Supabase, Firebase, AWS/custom, generic REST API, or another suitable backend.",
+      "safetyNotes": "The base avoids backend-only secrets in frontend code and should use client-safe public keys only when live integrations are added.",
+      "screenshots": [
+        "base-os-landing.png",
+        "base-os-dashboard.png",
+        "base-os-pwa.png",
+        "base-os-settings.png",
+        "base-os-mobile.png"
+      ],
+      "branding": "Powered by 4P3X Intelligent AI\u2122 \u2014 Created by Kyzel Kreates\u2122",
+      "demoLiveStatus": "Working hosted demo \u2014 backend-ready",
+      "caseStudyNotes": "This is the architectural foundation of the 4P3X Verse\u2122. It proves the concept: one controlled base system can be refactored into many sector-ready products. It demonstrates dashboard shell, PWA structure, demo/live data separation, backend-ready planning, and premium 4P3X design standards."
+    },
+    {
+      "id": "careerlink",
+      "title": "CareerLink OS\u2122",
+      "url": "https://careerlinkos.vercel.app",
+      "category": "Coaching & Support",
+      "type": "Job Search Compliance Dashboard + Jobseeker PWA",
+      "status": "Live running project",
+      "baseSystem": "Training/support base refactor",
+      "tagline": "Structured job-search evidence, coaching support, and activity tracking.",
+      "short": "A coach dashboard and jobseeker PWA for employability support, activity tracking, evidence capture, and progress visibility.",
+      "writeup": "CareerLink OS\u2122 turns the modular dashboard + PWA architecture into an employability and job-search accountability platform. The system is designed for coaches, employment support teams, training providers, and jobseekers who need structured activity, evidence, reminders, progress tracking, and review-ready reporting. The dashboard gives support staff a clear view of activity and progress, while the PWA gives jobseekers a direct mobile-first tool for recording actions, tasks, evidence, and updates. In demo mode it presents a working product experience with safe sample data. In live mode, the same structure can be connected to a backend so real users, real activity logs, client records, and reporting workflows can be managed persistently.",
+      "features": [
+        "Coach dashboard",
+        "Jobseeker PWA",
+        "Activity tracking",
+        "Evidence records",
+        "Progress visibility",
+        "Backend-ready settings",
+        "Demo/live separation"
+      ],
+      "targetUsers": [
+        "Job coaches",
+        "Employability providers",
+        "Training organisations",
+        "Charities",
+        "Councils",
+        "Jobseekers"
+      ],
+      "backendReadiness": "Live mode can be connected to Supabase or equivalent backend for real users, records, authentication, and dashboard/PWA sync.",
+      "safetyNotes": "The platform supports coaching workflows and evidence capture; it should not make automated welfare, legal, or benefits decisions.",
+      "screenshots": [
+        "careerlink-landing.png",
+        "careerlink-dashboard.png",
+        "careerlink-pwa.png",
+        "careerlink-settings.png",
+        "careerlink-mobile.png"
+      ],
+      "branding": "CareerLink OS\u2122 \u2014 Powered by 4P3X Intelligent AI\u2122 \u2014 Created by Kyzel Kreates\u2122",
+      "demoLiveStatus": "Working hosted demo \u2014 backend-ready",
+      "caseStudyNotes": "CareerLink OS\u2122 shows how the base becomes an employability platform. A coach sees jobseeker activity. A jobseeker records tasks, evidence, and progress on their PWA. The architecture supports real DWP/charity/council-style workflows with backend-ready reporting."
+    },
+    {
+      "id": "therapylink",
+      "title": "TherapyLink OS\u2122",
+      "url": "https://therapylinkos.vercel.app",
+      "category": "Health, Wellbeing & Recovery",
+      "type": "Therapist Dashboard + Patient PWA",
+      "status": "Live running project",
+      "baseSystem": "Wellbeing/support base refactor",
+      "tagline": "A careful support system for therapist-led wellbeing workflows.",
+      "short": "A therapist dashboard and patient PWA concept for check-ins, calming exercises, progress visibility, and backend-ready sync.",
+      "writeup": "TherapyLink OS\u2122 demonstrates how the 4P3X modular system can be reshaped into a wellbeing support platform. It combines a practitioner-facing dashboard with a patient/client PWA for check-ins, calming exercises, support content, progress records, and visibility back to the dashboard. The value is in the controlled workflow: the PWA helps users record how they are doing, while the dashboard helps a practitioner or support worker review patterns and follow-up needs. The product is designed to be careful, human-reviewed, and advisory. It is not positioned as medical diagnosis, emergency care, or a replacement for therapy. In demo mode, it proves the experience; in live mode, it can be connected to a secure backend with real users, real records, authentication, and appropriate privacy controls.",
+      "features": [
+        "Therapist dashboard",
+        "Patient/client PWA",
+        "Check-ins",
+        "Calming exercises",
+        "Progress records",
+        "Demo/live toggle",
+        "Backend-ready sync"
+      ],
+      "targetUsers": [
+        "Therapists",
+        "Wellbeing coaches",
+        "Support workers",
+        "Community organisations",
+        "Pilot programmes"
+      ],
+      "backendReadiness": "Backend-ready for Supabase, Firebase, or another secure backend, with real-user authentication and controlled data separation.",
+      "safetyNotes": "Support and wellbeing software only. It does not diagnose, treat, replace therapy, or replace emergency support.",
+      "screenshots": [
+        "therapylink-landing.png",
+        "therapylink-dashboard.png",
+        "therapylink-pwa.png",
+        "therapylink-settings.png",
+        "therapylink-mobile.png"
+      ],
+      "branding": "TherapyLink OS\u2122 \u2014 Powered by 4P3X Intelligent AI\u2122 \u2014 Created by Kyzel Kreates\u2122",
+      "demoLiveStatus": "Working hosted demo \u2014 backend-ready",
+      "caseStudyNotes": "TherapyLink OS\u2122 adapts the base into a careful wellbeing support platform. It does not replace professional therapy. It creates a safe, structured digital layer between a practitioner and their client for check-ins, exercises, and progress visibility."
+    },
+    {
+      "id": "four-paws",
+      "title": "Four Paws Training & Enrichment Academy\u2122",
+      "url": "https://fourpawsdemo.vercel.app/ap3x/demo/index.html",
+      "category": "Learning & Training",
+      "type": "Dog Training Academy Dashboard + Owner PWA",
+      "status": "Live running project",
+      "baseSystem": "Learning/training base refactor",
+      "tagline": "An AI-assisted canine training academy with trainer tools and owner learning flow.",
+      "short": "A dog training LMS and owner PWA with academy positioning, behaviour tracking, structured lessons, and trainer intelligence concepts.",
+      "writeup": "Four Paws Training & Enrichment Academy\u2122 is the pet-training variant of the 4P3X Verse\u2122. It takes the reusable learning architecture and adapts it into a professional canine behaviour and training product. The platform presents a trainer command centre, owner-facing PWA, structured puppy-learning content, progression logic, enrichment planning, certification concepts, and trainer intelligence features. The live demo positions the product as a scalable academy platform for professional dog trainers who need a digital layer between sessions. It demonstrates how the same underlying base can support lessons, modules, owner engagement, reporting, progress visibility, and academy branding.",
+      "features": [
+        "Trainer Intelligence OS",
+        "Owner AI Coach PWA",
+        "Puppy Masterclass LMS",
+        "Behaviour metrics",
+        "Enrichment planner",
+        "Certification concept",
+        "White-label potential"
+      ],
+      "targetUsers": [
+        "Dog trainers",
+        "Pet academies",
+        "Behaviour specialists",
+        "Pet-tech pilots",
+        "Training businesses"
+      ],
+      "backendReadiness": "Can evolve from local-first demo into multi-trainer live SaaS using Supabase or another backend for client records, sync, accounts, and reporting.",
+      "safetyNotes": "Training guidance should remain educational and trainer-reviewed, not a substitute for professional veterinary or behavioural assessment where required.",
+      "screenshots": [
+        "four-paws-landing.png",
+        "four-paws-trainer-os.png",
+        "four-paws-owner-pwa.png",
+        "four-paws-deployment.png",
+        "four-paws-mobile.png"
+      ],
+      "branding": "Four Paws Training and Enrichment Academy\u2122",
+      "demoLiveStatus": "Working hosted demo \u2014 backend-ready",
+      "caseStudyNotes": "Four Paws shows the base becoming a pet training academy LMS. Trainer intelligence dashboard + owner PWA + structured lesson flow. Demonstrates that the architecture works for education and certification workflows across any training domain."
+    },
+    {
+      "id": "big-v-single",
+      "title": "Big V\u2019s Best Routes\u2122 \u2014 Single User Multi-Vehicle",
+      "url": "https://bv1user.vercel.app",
+      "category": "Fleet, Transport & Route Systems",
+      "type": "Safety & Legal Compliance First Route Planner",
+      "status": "Live running project",
+      "baseSystem": "Fleet/driver PWA base refactor",
+      "tagline": "A safer route-planning dashboard for people managing multiple vehicles.",
+      "short": "A route-planning and driver PWA concept for single users with vans, RVs, motorhomes, trailers, work vehicles, or multiple vehicle profiles.",
+      "writeup": "Big V\u2019s Best Routes\u2122 Single User variant adapts the fleet and driver PWA base into a consumer/prosumer route planning product. Instead of focusing only on fleet managers, it targets people who own or use multiple vehicles, including vans, motorhomes, trailers, leisure vehicles, and work vehicles. The idea is simple: different vehicles have different legal, physical, and safety constraints. The dashboard can hold vehicle profiles, route preferences, safety/legal notes, map settings, and driver PWA flows. Demo mode can use OpenStreetMap-compatible map rendering and route simulation, while live mode can connect a backend and routing provider such as GraphHopper where configured. The system is intentionally advisory: it supports safer planning but must not guarantee legal route certainty.",
+      "features": [
+        "Vehicle profiles",
+        "Route planner dashboard",
+        "Driver PWA",
+        "Safety/legal advisory layer",
+        "OSM/MapLibre direction",
+        "GraphHopper-ready configuration",
+        "Demo/live backend path"
+      ],
+      "targetUsers": [
+        "Motorhome owners",
+        "RV owners",
+        "Van users",
+        "Small trades",
+        "Drivers with trailers",
+        "Multi-vehicle households"
+      ],
+      "backendReadiness": "Backend-ready for persistent vehicle profiles, saved routes, driver PWA sync, and route history.",
+      "safetyNotes": "Advisory only. Drivers remain responsible for checking signs, restrictions, road conditions, legal requirements, and live conditions.",
+      "screenshots": [
+        "big-v-single-landing.png",
+        "big-v-single-dashboard.png",
+        "big-v-single-route.png",
+        "big-v-single-pwa.png",
+        "big-v-single-mobile.png"
+      ],
+      "branding": "Big V's Best Routes\u2122 \u2014 Single User Multi-Vehicle",
+      "demoLiveStatus": "Working hosted demo \u2014 backend-ready",
+      "caseStudyNotes": "Big V's Best Routes\u2122 shows the base becoming a safety-first multi-vehicle route planning tool for individual users. Demonstrates how the architecture handles map integration, vehicle profiles, safety/legal advisory checks, and driver PWA flows."
+    },
+    {
+      "id": "responselink",
+      "title": "ResponseLink OS\u2122",
+      "url": "https://responselinkosv1.vercel.app",
+      "category": "Education, Care & Community Support",
+      "type": "Community Welfare & Mobile Response Platform",
+      "status": "Live running project",
+      "baseSystem": "Fleet command + responder PWA refactor",
+      "tagline": "A command dashboard, responder PWA, and service user PWA for welfare coordination.",
+      "short": "A welfare coordination platform for visits, outreach tasks, check-ins, incident reporting, escalation workflow, and evidence capture.",
+      "writeup": "ResponseLink OS\u2122 is one of the strongest examples of the 4P3X refactor concept. It takes patterns from fleet control, dispatch, driver PWA workflows, route/session states, and dashboard monitoring, then reshapes them into a human welfare and mobile response platform. The system is designed around a command dashboard, responder PWA, and service user PWA. It can support welfare visits, outreach tasks, responder check-ins, service user updates, incident reports, escalation records, and evidence capture. Its value is visibility: supervisors can see mission states and missing information, while field responders and service users have simple mobile tools. ResponseLink OS\u2122 must remain advisory and coordination-support only. It does not replace emergency services, safeguarding professionals, clinical judgement, or legal duties.",
+      "features": [
+        "Command dashboard",
+        "Responder PWA",
+        "Service user PWA",
+        "Mission states",
+        "Check-ins",
+        "Incident reports",
+        "Escalation records",
+        "Evidence capture",
+        "AI oversight concept"
+      ],
+      "targetUsers": [
+        "Charities",
+        "Councils",
+        "Housing associations",
+        "Outreach teams",
+        "Community response teams",
+        "Support organisations"
+      ],
+      "backendReadiness": "Live mode can connect to Supabase, Firebase, AWS/custom, or REST backend for real missions, users, sync, authentication, and reporting.",
+      "safetyNotes": "Advisory and coordination-support only. It does not replace emergency services, safeguarding professionals, clinical judgement, or legal responsibilities.",
+      "screenshots": [
+        "responselink-landing.png",
+        "responselink-command.png",
+        "responselink-responder-pwa.png",
+        "responselink-service-user-pwa.png",
+        "responselink-mobile.png"
+      ],
+      "branding": "ResponseLink OS\u2122 \u2014 Powered by 4P3X Intelligent AI\u2122",
+      "demoLiveStatus": "Working hosted demo \u2014 backend-ready",
+      "caseStudyNotes": "ResponseLink OS\u2122 shows the base becoming a community welfare and mobile response platform. It is the most complex refactor \u2014 command dashboard, responder PWA, service user PWA, welfare missions, escalation, and incident evidence. Does not replace emergency services."
+    },
+    {
+      "id": "big-v-v1",
+      "title": "Big V\u2019s Best Routes\u2122 \u2014 V1 Route System",
+      "url": "https://bv1userv1.vercel.app/",
+      "category": "Fleet, Transport & Route Systems",
+      "type": "Route Planning + Driver Safety Variant",
+      "status": "Live running project",
+      "baseSystem": "Route/fleet base variant",
+      "tagline": "A second live route-system variant proving repeatable refactoring.",
+      "short": "A second Big V\u2019s route variant showing the same transport architecture can support multiple product directions and UI versions.",
+      "writeup": "Big V\u2019s Best Routes\u2122 V1 is an additional live route-system variant that strengthens the portfolio because it proves the route/fleet concept is repeatable, not a one-off. It can be presented as a second branch of the same transport architecture: vehicle-aware planning, route-session thinking, driver-facing PWA delivery, safety-first messaging, map-provider flexibility, and backend-ready operation. This project should sit beside the single-user version to show product variation: one architecture can support fleet, driver, single-user, multi-vehicle, RV, motorhome, or small-business routing tools.",
+      "features": [
+        "Route dashboard concept",
+        "Driver-facing workflow",
+        "Safety-first positioning",
+        "Map-provider flexibility",
+        "Vehicle-aware route logic",
+        "Backend-ready direction"
+      ],
+      "targetUsers": [
+        "Route planners",
+        "Single users",
+        "Small fleets",
+        "RV/motorhome users",
+        "Portfolio reviewers"
+      ],
+      "backendReadiness": "Can be connected to a live backend for route history, vehicle records, trip sessions, and dashboard/PWA sync.",
+      "safetyNotes": "Advisory only; never guarantee legal routing or road suitability.",
+      "screenshots": [
+        "big-v-v1-landing.png",
+        "big-v-v1-dashboard.png",
+        "big-v-v1-map.png",
+        "big-v-v1-pwa.png",
+        "big-v-v1-mobile.png"
+      ],
+      "branding": "Big V's Best Routes\u2122 \u2014 Single User V1",
+      "demoLiveStatus": "Working hosted demo \u2014 iterative variant",
+      "caseStudyNotes": "Big V's Best Routes\u2122 V1 is a second live iteration of the route planning direction. It demonstrates iterative product development \u2014 refining the same product concept across multiple hosted versions."
+    },
+    {
+      "id": "sleep-reset",
+      "title": "Sleep & Reset System\u2122",
+      "url": "https://sleepandresetdemo.vercel.app/ap3x/demo/index.html",
+      "category": "Health, Wellbeing & Recovery",
+      "type": "Sleep Recovery Dashboard + User Reset PWA",
+      "status": "Live running project",
+      "baseSystem": "Wellbeing/recovery base refactor",
+      "tagline": "Recovery by design. Sleep by intelligence.",
+      "short": "A sleep and nervous-system reset platform with user PWA, coach dashboard, recovery check-ins, guided reset sessions, and trend visibility.",
+      "writeup": "Sleep & Reset System\u2122 applies the 4P3X dashboard + PWA model to recovery, sleep support, and nervous-system reset routines. The live demo presents a user reset app and wellness dashboard working together: users can complete sleep check-ins, guided breathing sessions, grounding routines, recovery logs, and progress reflections, while a dashboard can show trends, deficits, and support prompts. The product is a strong example of how the base system can be reshaped into a wellness-support product with a calm user experience and structured data flow. It should be positioned as informational wellbeing support, not a medical device or clinical treatment system.",
+      "features": [
+        "User Reset PWA",
+        "Wellness dashboard",
+        "Sleep check-ins",
+        "Guided breathing",
+        "Recovery trends",
+        "Reset journal",
+        "Streaks and goals",
+        "AI-style pattern feedback"
+      ],
+      "targetUsers": [
+        "Wellbeing coaches",
+        "Burnout recovery programmes",
+        "High performers",
+        "Workplace wellbeing teams",
+        "Recovery support pilots"
+      ],
+      "backendReadiness": "Can become live with authenticated users, persistent recovery records, dashboard monitoring, and backend sync.",
+      "safetyNotes": "Not a medical device. Informational support only; users should seek professional help for health concerns.",
+      "screenshots": [
+        "sleep-reset-landing.png",
+        "sleep-reset-user-pwa.png",
+        "sleep-reset-dashboard.png",
+        "sleep-reset-sessions.png",
+        "sleep-reset-mobile.png"
+      ],
+      "branding": "Sleep and Reset System \u2014 Powered by 4P3X Intelligent AI\u2122",
+      "demoLiveStatus": "Working hosted demo \u2014 backend-ready",
+      "caseStudyNotes": "The Sleep and Reset System shows the base becoming a wellbeing and recovery support product. Focuses on routines, reset tools, guided support, and sleep hygiene content. Does not make medical claims."
+    },
+    {
+      "id": "quantum-compliance",
+      "title": "Quantum Compliance OS\u2122",
+      "url": "https://quantumcomplianceos.vercel.app/",
+      "category": "Compliance, Audit & Evidence",
+      "type": "Defensive Security & Quantum-Readiness Assessment Platform",
+      "status": "Live running project",
+      "baseSystem": "Compliance/evidence base refactor",
+      "tagline": "Defensive compliance intelligence for system readiness, evidence, and reporting.",
+      "short": "A local-first defensive compliance and readiness system for audits, recommendations, evidence, and security posture improvement.",
+      "writeup": "Quantum Compliance OS\u2122 shows how the 4P3X architecture can move beyond training and wellbeing into compliance, audit, and evidence workflows. It is positioned as a defensive system for assessment, reporting, recommendation capture, and readiness planning. The product direction is useful for organisations that need a structured way to review systems, document issues, generate improvement priorities, and prepare evidence. It should remain strictly defensive and compliance-focused. It must not provide offensive security tooling, exploit automation, credential attacks, or unauthorised scanning. In the portfolio, it demonstrates that the 4P3X base can support more serious enterprise-style product categories.",
+      "features": [
+        "Compliance dashboard",
+        "Readiness assessment",
+        "Evidence capture",
+        "Recommendation workflow",
+        "Local-first demo",
+        "Report-ready structure",
+        "Defensive security positioning"
+      ],
+      "targetUsers": [
+        "Small businesses",
+        "Compliance teams",
+        "Security consultants",
+        "Audit support teams",
+        "Grant/funding reviewers",
+        "Technology pilots"
+      ],
+      "backendReadiness": "Can move to live mode with organisation accounts, assessment history, evidence storage, exportable reports, and secure backend records.",
+      "safetyNotes": "Defensive and authorised use only. No offensive security, exploit, credential, stealth, or unauthorised scanning features.",
+      "screenshots": [
+        "quantum-compliance-landing.png",
+        "quantum-compliance-dashboard.png",
+        "quantum-compliance-assessment.png",
+        "quantum-compliance-report.png",
+        "quantum-compliance-mobile.png"
+      ],
+      "branding": "Quantum Compliance OS\u2122 \u2014 Powered by 4P3X Intelligent AI\u2122",
+      "demoLiveStatus": "Working hosted demo \u2014 backend-ready",
+      "caseStudyNotes": "Quantum Compliance OS\u2122 shows the base becoming a compliance readiness platform. Supports scanning, recommendations, risk awareness, reports, and readiness tracking. Advisory only. Does not guarantee compliance."
+    },
+    {
+      "id": "anxietycore",
+      "title": "AnxietyCore\u2122",
+      "url": "https://anxietycorefresh.vercel.app/ap3x/demo/index.html",
+      "category": "Health, Wellbeing & Recovery",
+      "type": "Anxiety Monitoring Patient PWA + Clinician Dashboard Demo",
+      "status": "Live running project",
+      "baseSystem": "Wellbeing monitoring base refactor",
+      "tagline": "A dual-system support demo for anxiety check-ins and dashboard visibility.",
+      "short": "A patient PWA and clinician-style dashboard demo with check-ins, risk-state rules, breathing exercises, notes, and progress visibility.",
+      "writeup": "AnxietyCore\u2122 is a dual-interface wellbeing demo: a patient-facing PWA for daily check-ins, exercises, and history, and a clinician-style dashboard for monitoring patterns, notes, and risk-state visibility. It is a strong portfolio piece because it shows how a dashboard + PWA architecture can create a clear loop between user input and support-side visibility. The live demo includes anxiety scale entries, trigger tags, grounding exercises, streak logic, risk-state rules, and dashboard views. The system must be positioned carefully: it is not a medical device, does not diagnose, and does not replace clinical care. Its role is to demonstrate structured support software, not automated treatment.",
+      "features": [
+        "Patient PWA",
+        "Clinician-style dashboard",
+        "Daily check-ins",
+        "Rules-based risk state",
+        "Breathing and grounding exercises",
+        "Notes",
+        "History charts",
+        "Local-first demo"
+      ],
+      "targetUsers": [
+        "Wellbeing pilots",
+        "Therapy support concepts",
+        "Coaches",
+        "Clinical-adjacent demo reviewers",
+        "Portfolio reviewers"
+      ],
+      "backendReadiness": "Can be made live with secure authentication, real client records, controlled access, and privacy-aware backend sync.",
+      "safetyNotes": "Not a medical device. Does not diagnose, treat, or replace therapy, clinical judgement, crisis support, or emergency services.",
+      "screenshots": [
+        "anxietycore-landing.png",
+        "anxietycore-patient-pwa.png",
+        "anxietycore-dashboard.png",
+        "anxietycore-exercises.png",
+        "anxietycore-mobile.png"
+      ],
+      "branding": "AnxietyCore\u2122 \u2014 Powered by 4P3X Intelligent AI\u2122",
+      "demoLiveStatus": "Working hosted demo \u2014 backend-ready",
+      "caseStudyNotes": "AnxietyCore\u2122 shows the base becoming an anxiety support and guided wellbeing PWA. Calming tools, structured content, self-reflection, and progress flow. Supportive/educational only \u2014 not medical care or emergency support."
+    }
+  ],
+  "futureVariants": [
+    "Training academy for any skill or trade",
+    "Manufacturing process training platform",
+    "Staff onboarding dashboard + worker PWA",
+    "Charity outreach coordination system",
+    "Housing association tenant support platform",
+    "Care visit coordination dashboard",
+    "Volunteer deployment platform",
+    "School support and learning tracker",
+    "Sports coaching academy",
+    "Fitness and recovery coach system",
+    "Pet-care franchise training platform",
+    "Compliance evidence tracker",
+    "Grant-readiness reporting tool",
+    "Investor readiness dashboard",
+    "Local business operations OS",
+    "Maintenance team dispatch + worker PWA",
+    "Event staff coordination system",
+    "Construction safety induction platform",
+    "Vehicle inspection and route compliance system",
+    "Mental wellbeing check-in platform",
+    "Sleep recovery coaching system",
+    "Community food-bank delivery coordination",
+    "Youth mentoring support platform",
+    "AI project documentation portal",
+    "Portfolio intelligence agent",
+    "SaaS client onboarding hub",
+    "White-label agency product hub",
+    "Multi-client consultant portal",
+    "Sector-specific dashboard + PWA generator"
+  ]
+}

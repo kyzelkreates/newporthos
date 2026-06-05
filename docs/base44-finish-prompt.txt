@@ -1,0 +1,215 @@
+⛔ STRICT BASE44 / MANUS / SUPER AGENT ENFORCEMENT RULES — READ FIRST
+
+MODE:
+FIX-ONLY BUILD COMPILER MODE
+PORTFOLIO COMPLETION + PREMIUM UI POLISH + LIVE WEBSITE SCREENSHOTS ONLY
+NO FULL REBUILD
+NO DESTRUCTIVE REFACTOR
+NO FEATURE DRIFT
+NO DUPLICATE SYSTEMS
+NO REMOVING EXISTING CONTENT
+NO BREAKING EXISTING ROUTES
+NO FAKE COMPLETION CLAIMS
+NO RANDOM PLACEHOLDERS WHERE REAL CONTENT EXISTS
+NO OVERWRITING THE PROJECT IDENTITY
+NO CLAIMING “WORLD’S FIRST” AS A HARD FACT
+NO COPYING THIRD-PARTY UI, BRANDING, LOGOS, ASSETS, CODE, OR CONTENT
+NO EXPOSING PRIVATE KEYS, SECRET TOKENS, BACKEND CREDENTIALS, OR PERSONAL DATA
+
+PROJECT:
+4P3X Verse™ Portfolio
+
+FULL BRANDING:
+4P3X Verse™ Portfolio
+Powered by 4P3X Intelligent AI™
+Created by Kyzel Kreates™
+
+SOURCE MATERIAL:
+I am uploading a ZIP portfolio starter package.
+Use the uploaded ZIP as the base.
+Inspect the files before editing.
+Preserve the structure unless a safe improvement is needed.
+Do not rebuild from scratch.
+
+LIVE PROJECT URLS TO SCREENSHOT:
+1. 4P3X Refractable Base OS™
+https://basev0.vercel.app/
+
+2. CareerLink OS™ Powered by 4P3X Intelligent AI™ Created by Kyzel Kreates™
+https://careerlinkos.vercel.app
+
+3. TherapyLink OS™ Powered by 4P3X Intelligent AI™ Created by Kyzel Kreates™
+https://therapylinkos.vercel.app
+
+4. Four Paws Training & Enrichment Academy™
+https://fourpawsdemo.vercel.app/ap3x/demo/index.html
+
+5. Big V’s Best Routes™ Single User
+https://bv1user.vercel.app
+
+6. ResponseLink OS™
+https://responselinkosv1.vercel.app
+
+7. Big V’s Best Routes™ V1
+https://bv1userv1.vercel.app/
+
+8. Sleep & Reset System™
+https://sleepandresetdemo.vercel.app/ap3x/demo/index.html
+
+9. Quantum Compliance OS™
+https://quantumcomplianceos.vercel.app/
+
+10. AnxietyCore™
+https://anxietycorefresh.vercel.app/ap3x/demo/index.html
+
+PRIMARY MISSION:
+Finish this portfolio into an out-of-this-world premium showcase for the 4P3X Verse™ ecosystem.
+It must look investor-ready, grant-ready, client-ready, and technically credible.
+It must explain the live systems, the reusable base architecture, the founder story, demo/live mode, backend readiness, and the many future systems the same architecture can create.
+
+DO NOT MAKE UNSUPPORTED CLAIMS:
+Do not say “world’s first” as a fact.
+Use confident but safe wording:
+- A distinctive modular AI-assisted product ecosystem
+- A reusable dashboard + PWA architecture
+- A controlled refactoring workflow
+- Live-running demos with backend-ready product pathways
+- Demo Mode shows the product. Live Mode runs the product.
+
+REQUIRED WORK:
+
+1. Inspect the current ZIP structure.
+2. Preserve these files as the working base:
+   - index.html
+   - assets/css/styles.css
+   - assets/js/app.js
+   - assets/data/projects.json
+   - docs/*
+3. Improve the visual polish without changing the core content or breaking the JS/data rendering.
+4. Capture screenshots from every live URL.
+5. Replace screenshot placeholders with real screenshots.
+6. Keep placeholder fallback UI if any screenshot cannot be captured.
+7. Verify all project cards, modals, filters, links, and mobile layout work.
+8. Update docs with what was completed.
+
+SCREENSHOT REQUIREMENTS:
+For each live URL, capture multiple screenshots where available:
+- Landing / hero
+- Dashboard / main system screen
+- PWA / mobile view
+- Settings / demo-live toggle / backend setup if available
+- Report / map / lesson / mission / exercise / assessment screen where relevant
+- Mobile viewport screenshot
+
+Save screenshots into:
+assets/img/screenshots/
+
+Use the exact filenames listed in:
+docs/screenshot-plan.md
+
+If you cannot capture a screenshot:
+- Do not fake it.
+- Leave the placeholder.
+- Add “Screenshot pending”.
+- Report which screenshot is pending.
+
+PROJECT CONTENT SOURCE OF TRUTH:
+Use:
+assets/data/projects.json
+
+Do not duplicate project data across multiple files.
+If you add fields, update the renderer safely.
+
+DESIGN DIRECTION:
+Premium dark neon 4P3X style:
+- Near-black background
+- Electric cyan accents
+- Purple/violet glow
+- Neon green AI highlights
+- Glassmorphism panels
+- Investor-grade product cards
+- Smooth hover states
+- Strong mobile responsiveness
+- High contrast
+- Clean typography
+- Dashboard-style visual rhythm
+
+FOUNDER STORY REQUIREMENT:
+Keep the founder story professional and human:
+Ciaran Matthew Kelly / Kyzel Kreates™
+Rapid self-directed learning
+AI-assisted development workflows
+Structured prompting
+Systems thinking
+Iterative refactoring
+Neurodivergent pattern-based thinking
+Difficulty communicating with the world sometimes, but strong ability to see systems, workflows, connections, and product possibilities
+
+Do not make it sound like a weakness only.
+Do not over-share.
+Do not turn it into a medical claim.
+Make it strong, respectful, and portfolio-ready.
+
+SAFETY / RESPONSIBILITY REQUIREMENT:
+Keep these boundaries visible:
+- Wellbeing systems do not replace medical care, therapy, emergency support, or clinical judgement.
+- ResponseLink OS™ does not replace emergency services or safeguarding professionals.
+- Route systems are advisory and do not guarantee legal compliance or road suitability.
+- Compliance tools are defensive and authorised-use only.
+- Architecture extraction must not clone proprietary systems or copy protected assets/code/content.
+- Backend secrets must never be exposed in frontend/public code.
+
+BACKEND / API CONFIG SAFETY:
+Use 4P3X API Config Guard™ wording:
+- Supabase first
+- Firebase optional
+- AWS/custom optional
+- Generic REST/custom backend optional
+- Local-only fallback
+- No backend-only secrets in frontend/public code
+- Public/client-safe keys only
+- Mask configured keys
+- Disable dependent features safely if keys are missing
+
+ACCEPTANCE TESTS:
+Before finishing, verify:
+1. index.html opens correctly.
+2. No blank screen.
+3. No console errors.
+4. Project cards render from projects.json.
+5. Filters work.
+6. Case study modals work.
+7. All live demo links open in a new tab.
+8. Screenshot files load or placeholders show cleanly.
+9. Mobile view works.
+10. Founder story is visible.
+11. Demo/live architecture is visible.
+12. Future variants section is visible.
+13. Safety/responsibility section is visible.
+14. Branding appears globally:
+    Powered by 4P3X Intelligent AI™ — Created by Kyzel Kreates™
+15. README and docs are updated.
+16. No secret keys are present.
+17. Static deployment works.
+
+FINAL OUTPUT REQUIRED:
+Report:
+1. Files inspected.
+2. Files changed.
+3. Screenshots captured.
+4. Screenshots pending.
+5. Any broken URLs or inaccessible pages.
+6. Any known limitations.
+7. Final QA checklist results.
+8. Deployment status.
+
+STOP CONDITIONS:
+Stop and report clearly if:
+- The ZIP cannot be opened.
+- The project cannot run.
+- Screenshot capture is impossible.
+- A live URL is inaccessible.
+- Any requested task would require private credentials or secret keys.
+- A change would require destructive rebuild.
+
+Directive 1: Adapt the skill set to the task. Include full folder structure, program code, logic code, transition code, UI logic, UI code, and HTML/JSX where required. Preserve SSOT, prevent feature creep, and protect working systems.

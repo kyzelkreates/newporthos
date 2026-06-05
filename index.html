@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>4P3X Verse™ Portfolio — Created by Kyzel Kreates™</title>
+  <meta name="description" content="4P3X Verse™ — a modular AI-assisted product ecosystem built from reusable dashboard + PWA architectures. Created by Kyzel Kreates™. Demo Mode shows the product. Live Mode runs the product." />
+  <meta name="author" content="Kyzel Kreates™ — Ciaran Matthew Kelly" />
+  <meta property="og:title" content="4P3X Verse™ Portfolio — Created by Kyzel Kreates™" />
+  <meta property="og:description" content="10 live working software systems built from reusable modular architecture. Powered by 4P3X Intelligent AI™." />
+  <meta property="og:type" content="website" />
+  <link rel="manifest" href="public/manifest.json" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="bg-orbit"></div>
+
+  <!-- ═══ HEADER ═══ -->
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="4P3X Verse Home">
+      <span class="brand-mark">4P3X</span>
+      <span>
+        <strong>4P3X Verse™</strong>
+        <small>Powered by 4P3X Intelligent AI™ — Kyzel Kreates™</small>
+      </span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#systems">Systems</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#founder">Founder</a>
+      <a href="#investor">Investors</a>
+      <a href="#agent">AI Agent</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══ HERO ═══ -->
+    <section class="hero section-pad">
+      <div class="hero-copy">
+        <p class="eyebrow">Powered by 4P3X Intelligent AI™ — Created by Kyzel Kreates™</p>
+        <h1>A modular AI-assisted product ecosystem built from reusable dashboard + PWA architectures.</h1>
+        <p class="lead">The 4P3X Verse™ shows how one controlled base system can be refactored into sector-ready software: training platforms, wellbeing systems, route planners, compliance tools, community response platforms, and more.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#systems">Explore Live Systems</a>
+          <a class="btn ghost" href="#founder">View Founder Story</a>
+          <a class="btn ghost" href="#architecture">See Demo/Live Architecture</a>
+        </div>
+        <div class="proof-strip" id="proofStrip"></div>
+      </div>
+      <aside class="hero-panel glass-card">
+        <span class="system-pulse"></span>
+        <h2>Demo Mode shows the product.<br />Live Mode runs the product.</h2>
+        <p>Each project is designed to run as a live demo first, then move toward real users, real records, authentication, persistence, and dashboard/PWA sync when a backend is connected.</p>
+        <div class="mini-grid">
+          <span>Dashboard</span><span>PWA</span>
+          <span>Local-first</span><span>Backend-ready</span>
+          <span>AI layer</span><span>Reports</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ═══ ECOSYSTEM EXPLANATION / ARCHITECTURE ═══ -->
+    <section class="section-pad intro-grid" id="architecture">
+      <div>
+        <p class="eyebrow">The core idea</p>
+        <h2>Not random demos. A repeatable software architecture.</h2>
+        <p>The 4P3X Verse™ is not one app. It is a growing ecosystem of working software systems built from reusable modular architecture. The same base structure can be refactored into sector-specific platforms with dashboards, PWAs, demo/live switching, reporting, AI oversight, and backend-ready setup. The same base can become many products because the architecture is designed to be refactored safely instead of rebuilt from scratch.</p>
+      </div>
+      <div class="architecture-stack">
+        <article>
+          <strong>01</strong>
+          <h3>Dashboard Layer</h3>
+          <p>Command centres, coach dashboards, trainer dashboards, compliance dashboards, route dashboards, and portfolio intelligence screens.</p>
+        </article>
+        <article>
+          <strong>02</strong>
+          <h3>PWA Layer</h3>
+          <p>Installable mobile-first user apps for learners, drivers, patients, service users, responders, owners, staff, and clients.</p>
+        </article>
+        <article>
+          <strong>03</strong>
+          <h3>Demo / Live Data Layer</h3>
+          <p>Demo data for presentation and safe testing. Live mode ready for real users and real records through a backend. Demo and real data must never be mixed.</p>
+        </article>
+        <article>
+          <strong>04</strong>
+          <h3>Backend-Ready Layer</h3>
+          <p>Supabase first, with Firebase, AWS/custom, generic REST/custom API, and local-only fallback options available per project.</p>
+        </article>
+        <article>
+          <strong>05</strong>
+          <h3>AI + Evidence Layer</h3>
+          <p>Advisory AI, reports, recommendations, risk visibility, readiness scoring, notes, and human-reviewed decision support.</p>
+        </article>
+        <article>
+          <strong>06</strong>
+          <h3>Refactor Layer</h3>
+          <p>Branding, terminology, content, workflows, data models, and UI sections can be reshaped into sector-specific products.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══ DEMO / LIVE MODE ═══ -->
+    <section class="section-pad live-mode">
+      <div class="glass-card wide-card">
+        <p class="eyebrow">Demo / live architecture</p>
+        <h2>Built to show now. Structured to operate later.</h2>
+        <div class="two-cols">
+          <div>
+            <h3>Demo Mode</h3>
+            <p>Presentation-ready sample data, local-first storage, safe walkthrough flows, working dashboard/PWA experience, and no backend dependency. Visitors can explore every feature without real user accounts or live data.</p>
+          </div>
+          <div>
+            <h3>Live Mode</h3>
+            <p>Demo data switched off. Real users enabled. Backend connected via Supabase, Firebase, AWS/custom, generic REST/custom API, or another suitable backend. Authentication added. Persistent records stored. Dashboard/PWA sync activated. Real-time reporting enabled.</p>
+          </div>
+        </div>
+        <p class="guardrail">4P3X API Config Guard™: no backend-only secrets in frontend/public code. Public client-safe keys only. Missing keys must disable dependent features safely. Never expose: SUPABASE_SERVICE_ROLE_KEY, OPENAI_API_KEY, STRIPE_SECRET_KEY, DATABASE_URL, JWT_SECRET, or any admin tokens in frontend code.</p>
+      </div>
+    </section>
+
+    <!-- ═══ LIVE SYSTEMS ═══ -->
+    <section class="section-pad" id="systems">
+      <div class="section-title">
+        <p class="eyebrow">Live running projects</p>
+        <h2>Systems already online</h2>
+        <p>These are the live projects currently running across the 4P3X Verse™ ecosystem. Each is a working hosted demo structured to become a live product when a backend is connected.</p>
+      </div>
+      <div class="search-wrap">
+        <input class="search-input" id="searchInput" type="search" placeholder="Search projects, categories, features…" aria-label="Search projects" />
+      </div>
+      <div class="filter-bar" id="filterBar"></div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <!-- ═══ MANY MORE IT CAN MAKE ═══ -->
+    <section class="section-pad variants">
+      <div class="section-title">
+        <p class="eyebrow">What else the architecture can become</p>
+        <h2>One Base. Many Product Directions.</h2>
+        <p>The reusable architecture can become many sector-ready systems through controlled refactoring — not by random cloning. This does not mean every product is automatically finished. It means the architecture has proven it can be refactored into multiple working directions with the right content, workflows, safety rules, and backend setup.</p>
+      </div>
+      <div class="variant-cloud" id="variantCloud"></div>
+    </section>
+
+    <!-- ═══ FOUNDER STORY ═══ -->
+    <section class="section-pad founder" id="founder">
+      <div class="founder-card glass-card">
+        <p class="eyebrow">Founder story</p>
+        <h2>Rapid Learning. Modular Thinking. Real Product Direction.</h2>
+        <p class="lead-small">Built by <strong>Ciaran Matthew Kelly</strong> through <strong>Kyzel Kreates™</strong>.</p>
+
+        <p>The 4P3X Verse™ has been built during a rapid self-directed learning window. In that time, I have used AI-assisted development, structured prompting, systems thinking, and controlled refactoring to turn reusable software bases into multiple working hosted product demos.</p>
+
+        <p>The achievement is not only the number of systems. The important part is the structure behind them: reusable dashboard + PWA architecture, demo/live mode switching, backend-ready planning, safety-aware AI layers, reporting, and sector-specific workflows.</p>
+
+        <p>I am neurodivergent, and that shapes how I think, build, and solve problems. Communication with the world can sometimes be difficult, but my brain is highly pattern-driven. I often see structures, connections, workflows, and system possibilities that are not obvious at first glance. The 4P3X Verse™ is a practical demonstration of that thinking: reusable software architecture, refactored into multiple working product directions.</p>
+
+        <p class="quote">"I have developed these projects during a rapid self-directed learning period, using AI-assisted development, structured prompting, systems thinking, and iterative refactoring. This demonstrates my ability to learn quickly, understand complex digital systems, build reusable architectures, and convert ideas into working product demos at speed."</p>
+      </div>
+    </section>
+
+    <!-- ═══ SCREENSHOTS REFERENCE ═══ -->
+    <section class="section-pad screenshots" id="screenshots">
+      <div class="section-title">
+        <p class="eyebrow">Live screenshot system</p>
+        <h2>50 real screenshots captured across all 10 projects</h2>
+        <p>Landing views, dashboard views, PWA views, mobile views, and feature views — captured directly from each live project URL.</p>
+      </div>
+      <div class="screenshot-plan" id="screenshotPlan"></div>
+    </section>
+
+    <!-- ═══ AI AGENT ═══ -->
+    <section class="section-pad agent" id="agent">
+      <div class="glass-card wide-card">
+        <p class="eyebrow">Onboard 4P3X Project Agent</p>
+        <h2>Static demo mode — live AI backend can be connected later.</h2>
+        <p>This portfolio includes a static AI-agent style guide. In live mode, it can be connected to a real AI backend to answer questions about projects, architecture, demo/live mode, backend readiness, founder story, and sector variants. No fake AI connection is active here — this is honest static mode.</p>
+        <div class="faq-grid">
+          <article>
+            <h3>What is 4P3X Verse™?</h3>
+            <p>A portfolio ecosystem of modular dashboard + PWA systems created by Kyzel Kreates™ from reusable base architectures across training, wellbeing, compliance, transport, and more.</p>
+          </article>
+          <article>
+            <h3>Are these only demos?</h3>
+            <p>They are live-running working demos structured to become real products when demo data is disabled and a backend is connected. Demo Mode shows the product. Live Mode runs the product.</p>
+          </article>
+          <article>
+            <h3>What makes it different?</h3>
+            <p>The value is the reusable architecture, controlled refactoring workflow, and ability to produce multiple sector-ready products from a consistent base without rebuilding from scratch.</p>
+          </article>
+          <article>
+            <h3>Can it support real users?</h3>
+            <p>Yes. With the right backend (Supabase, Firebase, AWS/custom, generic REST/custom API), authentication, data model, privacy rules, and sync layer added per project.</p>
+          </article>
+          <article>
+            <h3>Who is this for?</h3>
+            <p>Training providers, coaches, therapists, charities, councils, housing associations, fleet operators, compliance teams, consultants, and small businesses needing custom dashboard + PWA systems.</p>
+          </article>
+          <article>
+            <h3>How modular is the base?</h3>
+            <p>Each project started from a shared architectural pattern. Branding, content, workflows, data models, and sector logic were refactored — not rebuilt — into each direction.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ TARGET CUSTOMERS ═══ -->
+    <section class="section-pad">
+      <div class="section-title">
+        <p class="eyebrow">Who this is built for</p>
+        <h2>Target customers across many sectors</h2>
+        <p>The 4P3X Verse™ architecture serves organisations and individuals who need custom dashboard + PWA solutions — without building everything from scratch.</p>
+      </div>
+      <div class="responsibility-grid">
+        <article><strong>Training &amp; Education</strong><br />Training providers, course creators, trade academies, staff onboarding teams, and apprenticeship coordinators.</article>
+        <article><strong>Coaching &amp; Support</strong><br />Career coaches, employment support workers, life coaches, recovery coaches, mentors, and wellbeing practitioners.</article>
+        <article><strong>Health &amp; Wellbeing</strong><br />Therapists, wellbeing organisations, mental health support teams, recovery services, and calm-routine product builders.</article>
+        <article><strong>Community &amp; Care</strong><br />Charities, councils, housing associations, outreach teams, community welfare organisations, and volunteer coordinators.</article>
+        <article><strong>Fleet &amp; Transport</strong><br />Fleet operators, van drivers, RV/motorhome owners, mobile workforce coordinators, and field inspection teams.</article>
+        <article><strong>Compliance &amp; Business</strong><br />Compliance teams, audit consultants, small businesses, agencies, grant/funding bodies, and investor-ready organisations.</article>
+      </div>
+    </section>
+
+    <!-- ═══ INVESTOR / GRANT READINESS ═══ -->
+    <section class="section-pad" id="investor">
+      <div class="section-title">
+        <p class="eyebrow">Investor and grant readiness</p>
+        <h2>Multiple live demos. Proven architecture. Real product directions.</h2>
+        <p>This portfolio is structured to demonstrate capability, reduce proof-of-concept risk, and show a clear path from working demo to live product deployment.</p>
+      </div>
+      <div class="investor-grid">
+        <div class="investor-card">
+          <h3>Reduced proof-of-concept risk</h3>
+          <p>Multiple live hosted demos are already working and accessible. Investors and grant bodies can see, click, and explore real product experiences before committing.</p>
+        </div>
+        <div class="investor-card">
+          <h3>Faster variant creation</h3>
+          <p>The reusable base architecture makes new product variants faster to develop. New sector directions can be created through controlled refactoring — not full rebuilds.</p>
+        </div>
+        <div class="investor-card">
+          <h3>Broad sector applicability</h3>
+          <p>Dashboard + PWA systems are useful across training, wellbeing, compliance, transport, community care, and operations — reducing single-sector dependency.</p>
+        </div>
+        <div class="investor-card">
+          <h3>Clear demo → live product path</h3>
+          <p>Demo/live switching creates a direct path from presentation to implementation. Backends can be connected to activate real users, real records, and real-time sync.</p>
+        </div>
+        <div class="investor-card">
+          <h3>AI oversight and reporting</h3>
+          <p>AI advisory layers, evidence capture, reporting, and readiness scoring create stronger value for compliance, welfare, training, and operations use cases.</p>
+        </div>
+        <div class="investor-card">
+          <h3>Honest portfolio — working directions</h3>
+          <p>This is a portfolio of working product directions, not unsupported promises. No fake valuations, no claimed revenue, no imaginary customers. What you see is what is built.</p>
+        </div>
+      </div>
+      <p class="investor-disclaimer">No fake valuations are presented. No customers or revenue are claimed unless explicitly provided. No investment or funding is claimed as secured. These are working hosted product demos on a clear path toward live products.</p>
+    </section>
+
+    <!-- ═══ SAFETY AND RESPONSIBILITY ═══ -->
+    <section class="section-pad responsibility">
+      <div class="section-title">
+        <p class="eyebrow">Safety and responsibility</p>
+        <h2>Advisory, human-reviewed, and honest about limits.</h2>
+      </div>
+      <div class="responsibility-grid">
+        <article><strong>Wellbeing systems</strong><br />Educational and supportive only. Do not replace medical care, clinical therapy, diagnosis, or emergency services.</article>
+        <article><strong>ResponseLink OS™</strong><br />Does not replace emergency services, safeguarding professionals, clinical judgement, or legal duties. Human supervision required.</article>
+        <article><strong>Route &amp; legal advisory</strong><br />Route and legal guidance is advisory only and does not guarantee legal compliance, road suitability, or live road safety.</article>
+        <article><strong>AI agents</strong><br />All AI outputs are advisory and should be human-reviewed. No automated welfare, legal, benefits, or clinical decisions are made.</article>
+        <article><strong>Architecture use</strong><br />App architecture refactoring must not clone proprietary systems or copy protected UI, branding, assets, code, or content.</article>
+        <article><strong>Backend secrets</strong><br />Backend-only secrets must never be exposed in frontend or public code. Public client-safe keys only in all frontend environments.</article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <strong>4P3X Verse™ Portfolio</strong>
+    <span>Powered by 4P3X Intelligent AI™ — Created by Kyzel Kreates™</span>
+    <span>Demo Mode shows the product. Live Mode runs the product.</span>
+    <span>© Kyzel Kreates™ — Ciaran Matthew Kelly</span>
+  </footer>
+
+  <!-- ═══ PROJECT MODAL ═══ -->
+  <dialog id="projectModal" class="project-modal" aria-modal="true" aria-label="Project details">
+    <button class="close-modal" id="closeModal" aria-label="Close project details">×</button>
+    <div id="modalContent"></div>
+  </dialog>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "4P3X Verse Portfolio",
+  "short_name": "4P3X Verse",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050712",
+  "theme_color": "#39f5ff",
+  "description": "4P3X Verse portfolio by Kyzel Kreates."
+}
