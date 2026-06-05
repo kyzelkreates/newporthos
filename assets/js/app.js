@@ -260,3 +260,87 @@ async function loadPortfolio() {
 }
 
 loadPortfolio();
+
+/* ══════════════════════════════════════════
+   AI GUIDE TOGGLE — v4
+   ══════════════════════════════════════════ */
+function initAIToggle() {
+  const btn      = document.getElementById('aiPowerBtn');
+  const body     = document.getElementById('aiBody');
+  const offline  = document.getElementById('aiOffline');
+  const dot      = document.getElementById('aiStatusDot');
+  const badge    = document.getElementById('aiBadge');
+  const label    = document.getElementById('aiToggleLabel');
+  if (!btn) return;
+
+  let isOn = true;
+
+  btn.addEventListener('click', () => {
+    isOn = !isOn;
+    if (isOn) {
+      // Turn ON
+      body.style.display    = '';
+      offline.style.display = 'none';
+      dot.classList.remove('offline');
+      badge.textContent = 'ONLINE';
+      badge.classList.remove('offline');
+      label.textContent = 'AI Active';
+      label.classList.remove('offline');
+      btn.classList.remove('offline');
+      btn.title = 'Turn AI Guide off';
+    } else {
+      // Turn OFF
+      body.style.display    = 'none';
+      offline.style.display = 'flex';
+      dot.classList.add('offline');
+      badge.textContent = 'OFFLINE';
+      badge.classList.add('offline');
+      label.textContent = 'AI Offline';
+      label.classList.add('offline');
+      btn.classList.add('offline');
+      btn.title = 'Turn AI Guide on';
+    }
+  });
+}
+
+/* ══════════════════════════════════════════
+   HUD READOUT — inject into hero panel
+   ══════════════════════════════════════════ */
+function injectHUD() {
+  const panel = document.querySelector('.hero-panel');
+  if (!panel) return;
+  const hud = document.createElement('div');
+  hud.className = 'hud-readout';
+  const now = new Date();
+  hud.innerHTML = `
+    <div class="hud-row"><span class="hud-key">SYS</span><span class="hud-val">4P3X-VERSE-OS</span></div>
+    <div class="hud-row"><span class="hud-key">VER</span><span class="hud-val">v3.0.0</span></div>
+    <div class="hud-row"><span class="hud-key">MODE</span><span class="hud-val">DEMO</span></div>
+    <div class="hud-row"><span class="hud-key">PROJECTS</span><span class="hud-val" id="hudProjects">--</span></div>
+    <div class="hud-row"><span class="hud-key">STATUS</span><span class="hud-val">ALL SYSTEMS GO</span></div>
+    <div class="hud-row"><span class="hud-key">TIME</span><span class="hud-val" id="hudClock">${now.toTimeString().slice(0,8)}</span></div>
+  `;
+  panel.appendChild(hud);
+  // Live clock
+  setInterval(() => {
+    const el = document.getElementById('hudClock');
+    if (el) el.textContent = new Date().toTimeString().slice(0,8);
+  }, 1000);
+}
+
+// Patch project count into HUD after load
+const _origRenderProofStrip = renderProofStrip;
+function updateHUDCount() {
+  const el = document.getElementById('hudProjects');
+  if (el) el.textContent = state.projects.length;
+}
+
+// Re-run new inits after main load
+const _origLoad = loadPortfolio;
+loadPortfolio = async function() {
+  await _origLoad();
+  initAIToggle();
+  injectHUD();
+  updateHUDCount();
+};
+loadPortfolio();
